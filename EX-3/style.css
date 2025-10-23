@@ -1,0 +1,14 @@
+/* TODO *//* TODO */
+button{
+    color:white;
+    padding:10px 20px;
+    border-radius: 10px;
+    background-color:lightpink;
+    border:3px hsl(323, 67%, 65%) solid;
+    transition: 0.5s;
+}
+button:hover{
+    cursor:pointer;
+    border-color:#5B2046;
+    background-color:#A44A7C;
+}

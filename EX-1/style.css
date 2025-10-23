@@ -1,0 +1,37 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+.box-1,.box-2,.box-3{
+    background-color: white;
+    width: calc(100% - 200px);      /* leaves 100px margin on left/right */
+    margin: 30px 100px;             /* 30px top/bottom, 100px sides */
+    padding: 20px;                  /* space inside box */
+    border-radius: 10px;            /* rounded corners */
+    box-sizing: border-box;
+}
+button{
+    padding: 10px;
+    border-radius: 30px;
+    border:none;
+}
+.button1{
+    background-color: rgb(30, 169, 169);
+    color:white;
+}
+.button1:hover{
+    cursor: pointer;
+}
+.button2{
+    background-color:orange;
+}
+.button2:hover{
+    cursor: pointer;
+}
+.button3{
+    background-color:purple;
+    color:white;
+}
+.button3:hover{
+    cursor: pointer;
+}
